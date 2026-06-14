@@ -1,1 +1,2 @@
 ERPNext Ghana Payroll
+Ghana Payroll
